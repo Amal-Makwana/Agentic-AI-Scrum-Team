@@ -49,6 +49,6 @@ A reusable, technology-agnostic framework for an AI-enabled Scrum team, with Cha
 
 The central framework repository is the source of truth for reusable personas, processes, prompts, skills, governance standards and templates. Each software project maintains its own repository for project-specific artefacts, such as requirements, design documents, architecture decisions, source code, tests and delivery evidence.
 
-Project-specific configuration and override rules, including how projects reference a framework version, remain to be defined. An optional framework management application may be introduced later.
+Each project uses a specific, approved central framework version, with controlled upgrades and project-specific overrides. The exact version-reference format, upgrade procedure and override authority remain to be defined. An optional framework management application may be introduced later.
 
 See [AGENTS.md](AGENTS.md) for repository-level working instructions and [governance/operating-model.md](governance/operating-model.md) for the current design baseline.
