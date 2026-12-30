@@ -1,6 +1,0 @@
-symbol,name,asset_type,sector,region,quantity,cost_per_unit
-ALFA,Alfa Software,Equity,Technology,North America,100,40.00
-BRVO,Bravo Bank,Equity,Financials,UK,200,12.50
-CHRL,Charlie Health,Equity,Healthcare,Europe,50,80.00
-GILT,Delta Gilt Fund,Bond,Government,UK,300,10.00
-CASH,Cash,Cash,Cash,UK,1000,1.00
