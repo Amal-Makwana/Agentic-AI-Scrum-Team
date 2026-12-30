@@ -15,7 +15,7 @@ A reusable, technology-agnostic framework for an AI-enabled Scrum team, with Cha
 | Governance | One human approver |
 | Collaboration | Hybrid: central coordination with direct agent collaboration where appropriate |
 | Architecture | Technology-agnostic core, platform-specific adapters |
-| Source of truth | GitHub; an optional management application may be added later |
+| Source of truth | Central GitHub framework repository; project-specific artefacts in their own repositories |
 | Initial platform | ChatGPT + GitHub |
 | Implementation | Manual validation first, automation later |
 
@@ -45,8 +45,10 @@ A reusable, technology-agnostic framework for an AI-enabled Scrum team, with Cha
 7. Pilot project
 8. Automation
 
-## Open decision
+## Repository separation
 
-Project distribution and configuration: standalone framework copies, a shared central framework, or a central framework with project-specific overrides. This remains to be confirmed.
+The central framework repository is the source of truth for reusable personas, processes, prompts, skills, governance standards and templates. Each software project maintains its own repository for project-specific artefacts, such as requirements, design documents, architecture decisions, source code, tests and delivery evidence.
+
+Project-specific configuration and override rules, including how projects reference a framework version, remain to be defined. An optional framework management application may be introduced later.
 
 See [AGENTS.md](AGENTS.md) for repository-level working instructions and [governance/operating-model.md](governance/operating-model.md) for the current design baseline.

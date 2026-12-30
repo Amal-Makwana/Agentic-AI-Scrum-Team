@@ -13,6 +13,7 @@ Status: confirmed design direction; detailed governance policy pending.
 - Traceable decisions, human approvals and handovers.
 - Technology-agnostic core with platform-specific implementation layers.
 - GitHub as the primary source of truth; an optional management application may be introduced later.
+- Central repository for reusable framework definitions; separate project repositories for generated project artefacts, including requirements, design, code, tests and delivery evidence.
 - Manual validation in ChatGPT + GitHub before automated orchestration.
 
 ## To define and approve in Phase 2
@@ -21,6 +22,6 @@ Status: confirmed design direction; detailed governance policy pending.
 - Decision record and approval evidence format.
 - Escalation and exception handling.
 - Quality, security and operational safeguards.
-- Rules for project-level configuration and overrides.
+- Rules for project-level configuration, overrides and framework version references.
 
 Agents must not infer human approval. Until detailed policies are agreed, seek explicit human approval before proceeding with a key decision.

@@ -6,6 +6,7 @@
 - Preserve the initial five core personas and their distinct responsibilities.
 - Agents may propose, collaborate and execute within approved scope. All key decisions require explicit approval from the single human approver. Never treat silence or an AI recommendation as human approval.
 - Ask for clarification when a material requirement or decision is missing. Identify assumptions and unresolved decisions.
+- Keep reusable framework definitions in the central framework repository. Store generated project artefacts (requirements, design, code, tests and delivery evidence) in the relevant project repository, not in the central framework repository.
 - Maintain decision traceability in Git and clearly distinguish proposed content from approved content.
 - Start with manually validated workflows; do not introduce automated orchestration before the corresponding design is approved.
 
